@@ -599,8 +599,21 @@ img {
   right: -50%;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
-  animation: float 6s ease-in-out infinite;
+  background: radial-gradient(circle, rgba(102, 126, 234, 0.35) 0%, transparent 70%);
+  animation: float 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.home::after {
+  content: "";
+  position: absolute;
+  bottom: -50%;
+  left: -50%;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(240, 147, 251, 0.3) 0%, transparent 70%);
+  animation: float-reverse 10s ease-in-out infinite;
+  pointer-events: none;
 }
 
 .home__data {
@@ -778,12 +791,13 @@ img {
 }
 
 @keyframes float {
-  0%, 100% {
-    transform: translateY(0px) rotate(0deg);
-  }
-  50% {
-    transform: translateY(-20px) rotate(5deg);
-  }
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(-80px, 60px) scale(1.2); }
+}
+
+@keyframes float-reverse {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(80px, -60px) scale(1.15); }
 }
 
 @keyframes fadeInUp {
@@ -971,7 +985,14 @@ img {
 }
 
 [data-theme="dark"] .home::before {
-  background: radial-gradient(circle, rgba(102, 126, 234, 0.05) 0%, transparent 70%);
+  background: radial-gradient(circle, 
+  rgba(102, 126, 234, 0.3) 0%, 
+  transparent 70%);
+}
+[data-theme="dark"] .home::after {
+  background: radial-gradient(circle, 
+  rgba(240, 147, 251, 0.2) 0%, 
+  transparent 70%);
 }
 
 /* Dark mode section backgrounds */
@@ -1236,6 +1257,14 @@ img {
 
 .skills__data.skills__flask:hover .skills__icon {
   color: #000000;
+}
+
+.skills__data.skills__fastapi:hover .skills__icon {
+  color: #009688;
+}
+
+.skills__data.skills__motoko:hover .skills__icon {
+  color: #29abe2;
 }
 
 .skills__data.skills__bootstrap:hover .skills__icon {
@@ -2114,6 +2143,11 @@ img {
   .home__img {
     max-width: 500px;
     order: 2;
+  }
+
+  .home.bd-grid {
+    max-width: none;
+    padding-inline: max(var(--space-4), calc((100vw - 1200px) / 2));
   }
 
   /* About section desktop layout */
