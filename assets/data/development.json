@@ -1,9 +1,9 @@
 [
   {
-    "title": "100 Days of Code: The Complete Python Bootcamp",
+    "title": "100 Days of Code: The Complete Python Pro Bootcamp",
     "provider": "Udemy",
     "image": "https://img-c.udemycdn.com/course/240x135/2776760_f176_10.jpg",
-    "course": "https://www.udemy.com/course-dashboard-redirect/?course_id=2776760",
+    "course": "https://www.udemy.com/course/100-days-of-code/?src=sac&kw=100",
     "dates": "March 2023 – January 2024",
     "skills": [
       "Python",
@@ -25,7 +25,7 @@
     "title": "Python Django – The Practical Guide",
     "provider": "Udemy",
     "image": "https://img-c.udemycdn.com/course/240x135/4015616_32a9_2.jpg",
-    "course": "https://www.udemy.com/course-dashboard-redirect/?course_id=4015616",
+    "course": "https://www.udemy.com/course/python-django-the-practical-guide/?src=sac&kw=python+Django+%E2%80%93+The+Practical+Guid",
     "dates": "February 2024 – August 2024",
     "skills": [
       "Django",
@@ -51,7 +51,7 @@
     "title": "The Complete Full Stack Web Development Bootcamp",
     "provider": "Udemy",
     "image": "https://img-c.udemycdn.com/course/240x135/1565838_e54e_18.jpg",
-    "course": "https://www.udemy.com/course-dashboard-redirect/?course_id=1565838",
+    "course": "https://www.udemy.com/course/the-complete-web-development-bootcamp/?src=sac&kw=web+deve",
     "dates": "September 2024 – Present",
     "skills": [
       "HTML",
