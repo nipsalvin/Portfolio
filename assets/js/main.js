@@ -118,7 +118,15 @@ window.addEventListener('scroll', () => {
 });
 
 /*===== DYNAMIC YEAR DISPLAY =====*/
-document.getElementById('year').textContent = new Date().getFullYear();
+const currentYear = new Date().getFullYear();
+const startYear = 2020;
+
+/*=== CURRENT YEAR  ===*/
+document.getElementById('year').textContent = currentYear;
+
+/*=== EXPERIENCE YEARS ===*/
+const experienceYears = currentYear - startYear;
+document.getElementById('experience-years').textContent = experienceYears;
 
 /*===== PORTFOLIO PROJECTS =====*/
 function createProjectAction(href, className, iconClass, label) {
