@@ -1,0 +1,61 @@
+[
+  {
+    "title": "100 Days of Code: The Complete Python Bootcamp",
+    "provider": "Udemy",
+    "image": "https://img-c.udemycdn.com/course/240x135/2776760_f176_10.jpg",
+    "course": "https://www.udemy.com/course-dashboard-redirect/?course_id=2776760",
+    "dates": "March 2023 – January 2024",
+    "skills": [
+      "NumPy",
+      "Pandas",
+      "Tkinter",
+      "JSON",
+      "APIs",
+      "Flask",
+      "SQLite",
+      "PostgreSQL",
+      "Web Scraping",
+      "Data Visualization"
+    ],
+    "repository": "https://github.com/nipsalvin/udemy-100DaysOfCode",
+    "certificate": "https://www.udemy.com/certificate/UC-b02f91c6-edd5-4153-910b-cdb4567b3842/"
+  },
+  {
+    "title": "Python Django – The Practical Guide",
+    "provider": "Udemy",
+    "image": "https://img-c.udemycdn.com/course/240x135/4015616_32a9_2.jpg",
+    "course": "https://www.udemy.com/course-dashboard-redirect/?course_id=4015616",
+    "dates": "February 2024 – August 2024",
+    "skills": [
+      "Advanced Django",
+      "AWS S3",
+      "EC2",
+      "Elastic Beanstalk"
+    ],
+    "repository": "https://github.com/nipsalvin/Python_Django-The_Practical_Guide",
+    "certificate": "https://www.udemy.com/certificate/UC-24713ce5-1e8e-47f6-9bf9-411164224625/"
+  },
+  {
+    "title": "Web Development Bootcamp",
+    "provider": "Udemy",
+    "image": "https://img-c.udemycdn.com/course/240x135/1565838_e54e_18.jpg",
+    "course": "https://www.udemy.com/course-dashboard-redirect/?course_id=1565838",
+    "dates": "September 2024 – Present",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "jQuery",
+      "APIs",
+      "Node.js",
+      "Express.js",
+      "OAuth",
+      "React.js",
+      "DApps",
+      "DeFi",
+      "Internet Computer (ICP)",
+      "Motoko"
+    ],
+    "repository": "https://github.com/nipsalvin/Web-Development-Bootcamp"
+  }
+]

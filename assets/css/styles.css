@@ -927,6 +927,7 @@ img {
 [data-theme="dark"] .skills__category,
 [data-theme="dark"] .about__stat,
 [data-theme="dark"] .work__card,
+[data-theme="dark"] .development__item,
 [data-theme="dark"] .contact__form {
   background: var(--card-bg);
   border-color: var(--card-border);
@@ -934,7 +935,8 @@ img {
 
 [data-theme="dark"] .skills__data:hover,
 [data-theme="dark"] .about__stat:hover,
-[data-theme="dark"] .work__card:hover {
+[data-theme="dark"] .work__card:hover,
+[data-theme="dark"] .development__item:hover {
   border-color: var(--primary-color);
 }
 
@@ -1542,8 +1544,9 @@ img {
 .work__btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: var(--space-2);
-  padding: var(--space-3) var(--space-6);
+  padding: var(--space-3) var(--space-4);
   background: var(--primary-gradient);
   color: var(--white);
   text-decoration: none;
@@ -1553,11 +1556,16 @@ img {
   transition: var(--transition-normal);
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 0;
 }
 
 .work__btn:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-lg);
+  color: var(--white);
 }
 
 /* Multiple action buttons */
@@ -1596,6 +1604,7 @@ img {
 
 .work__btn--code:hover {
   background: var(--gray-900);
+  color: var(--white);
 }
 
 .work__btn--demo {
@@ -1889,6 +1898,76 @@ img {
     gap: var(--space-10);
     max-width: 1300px;
   }
+}
+
+/*===== PROFESSIONAL DEVELOPMENT =====*/
+.development__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-8);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.development__item {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-8);
+  overflow: hidden;
+  transition: var(--transition-slow);
+}
+
+.development__item:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-2xl);
+  border-color: var(--primary-color);
+}
+
+.development__title {
+  font-size: var(--fs-lg);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin-bottom: var(--space-3);
+}
+
+.development__meta {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  margin-bottom: var(--space-6);
+}
+
+.development__skills {
+  margin-bottom: var(--space-6);
+}
+
+.development__item .work__actions {
+  flex-direction: column;
+  margin-top: auto;
+}
+
+.development__item .work__btn {
+  flex: none;
+  width: 100%;
+}
+
+.development__img {
+  margin: calc(var(--space-8) * -1) calc(var(--space-8) * -1) var(--space-6);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+}
+
+.development__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
 }
 
 /*===== MODERN CONTACT SECTION =====*/

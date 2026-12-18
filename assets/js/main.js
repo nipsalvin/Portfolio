@@ -363,6 +363,90 @@ function loadProjects() {
 
 loadProjects();
 
+/*===== PROFESSIONAL DEVELOPMENT =====*/
+function createDevelopmentItem(course) {
+    const item = document.createElement('article');
+    item.className = 'development__item';
+
+    if (course.image) {
+        const imageWrap = document.createElement('div');
+        imageWrap.className = 'development__img';
+        const image = document.createElement('img');
+        image.src = course.image;
+        image.alt = course.title;
+        imageWrap.appendChild(image);
+        item.appendChild(imageWrap);
+    }
+
+    const title = document.createElement('h3');
+    title.className = 'development__title';
+    title.textContent = course.title;
+
+    const meta = document.createElement('p');
+    meta.className = 'development__meta';
+    meta.textContent = `${course.provider} · ${course.dates}`;
+
+    const skills = document.createElement('div');
+    skills.className = 'work__tech development__skills';
+    (course.skills || []).forEach((skill) => {
+        const badge = document.createElement('span');
+        badge.className = 'tech-tag';
+        badge.textContent = skill;
+        skills.appendChild(badge);
+    });
+
+    const actions = document.createElement('div');
+    actions.className = 'work__actions';
+    if (course.course) {
+        actions.appendChild(createProjectAction(
+            course.course,
+            'work__btn',
+            'bx bxl-udemy',
+            'Course'
+        ));
+    }
+    if (course.repository) {
+        actions.appendChild(createProjectAction(
+            course.repository,
+            'work__btn work__btn--code',
+            'bx bxl-github',
+            'Repository'
+        ));
+    }
+    if (course.certificate) {
+        actions.appendChild(createProjectAction(
+            course.certificate,
+            'work__btn',
+            'bx bx-certification',
+            'Certificate'
+        ));
+    }
+
+    item.append(title, meta, skills, actions);
+    return item;
+}
+
+function loadDevelopment() {
+    const container = document.getElementById('development-container');
+    if (!container) return;
+
+    fetch('assets/data/development.json')
+        .then((response) => {
+            if (!response.ok) {
+                throw new Error('Could not load development');
+            }
+            return response.json();
+        })
+        .then((courses) => {
+            container.replaceChildren(...courses.map(createDevelopmentItem));
+        })
+        .catch(() => {
+            container.textContent = 'Courses could not be loaded. Serve this site over HTTP so the course file can be read.';
+        });
+}
+
+loadDevelopment();
+
 /*===== CONTACT FORM TO WHATSAPP =====*/
 const contactForm = document.getElementById('contact-form');
 const contactNotice = document.getElementById('contact-notice');
