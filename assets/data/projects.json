@@ -1,0 +1,163 @@
+[
+  {
+    "title": "Name Card",
+    "description": "Modern digital business card with interactive design, contact information, and social media links. Features smooth animations and responsive layout.",
+    "image": "assets/img/name-card.png",
+    "alt": "Digital Name Card",
+    "tech": [
+      { "label": "HTML5", "class": "tech-html" },
+      { "label": "CSS3", "class": "tech-css" },
+      { "label": "JavaScript", "class": "tech-js" },
+      { "label": "Git/Github", "class": "tech-responsive" }
+    ],
+    "code": "https://github.com/nipsalvin/name_card",
+    "demo": "https://nipsalvin.github.io/name_card/"
+  },
+  {
+    "title": "Blacktech Limited",
+    "description": "Modern corporate website for a technology company featuring responsive design, interactive elements, and professional branding.",
+    "image": "assets/img/blacktech.png",
+    "alt": "BlackTech Corporate Website",
+    "tech": [
+      { "label": "HTML5", "class": "tech-html" },
+      { "label": "CSS3", "class": "tech-css" },
+      { "label": "JavaScript", "class": "tech-js" },
+      { "label": "WordPress", "class": "tech-wordpress" }
+    ],
+    "demo": "https://www.blacktech.co.ke/"
+  },
+  {
+    "title": "Shelf-Flow",
+    "description": "Retail inventory and sales platform for products, stock levels, customers, and daily sales, with low-stock alerts.",
+    "image": "assets/img/shelfflow.png",
+    "alt": "Shelfflow",
+    "tech": [
+      { "label": "Django", "class": "tech-django" },
+      { "label": "Bootstrap", "class": "tech-bootstrap" },
+      { "label": "Render", "class": "tech-render" },
+      { "label": "PostgreSQL", "class": "tech-postgresql" }
+    ],
+    "demo": "https://shelfflow.blacktech.co.ke/"
+  },
+  {
+    "title": "Live Better with Betty",
+    "description": "Wellness e-commerce platform for NeoLife nutrition, personal care, and home care products, with product browsing, accounts, and online shopping.",
+    "image": "assets/img/live-better-with-betty.png",
+    "alt": "Live Better with Betty",
+    "tech": [
+      { "label": "Next Js", "class": "tech-nextjs" },
+      { "label": "React Js", "class": "tech-react" },
+      { "label": "Cloudflare", "class": "tech-cloudflare" },
+      { "label": "PostgreSQL", "class": "tech-postgresql" }
+    ],
+    "demo": "https://livebetterwithbetty.com"
+  },
+  {
+    "title": "I Run Kinoo",
+    "description": "Community website for a Kinoo running club. Members can see upcoming runs, rides, walks, and hikes, browse the gallery and partners, and join the WhatsApp community.",
+    "image": "assets/img/irunkinoo.png",
+    "alt": "I Run Kinoo",
+    "tech": [
+      { "label": "Next Js", "class": "tech-nextjs" },
+      { "label": "React", "class": "tech-react" },
+      { "label": "Cloudflare", "class": "tech-cloudflare" },
+      { "label": "PostgreSQL", "class": "tech-postgresql" }
+    ],
+    "demo": "https://irunkinoo.co.ke"
+  },
+  {
+    "title": "Sansiro",
+    "description": "Fragrance shop for Sansiro Perfume, with 8ml pocket sprays and 50ml bottles, new arrivals, and a cart.",
+    "image": "assets/img/sansiro.png",
+    "alt": "Sansiro Perfume",
+    "tech": [
+      { "label": "Cloudflare", "class": "tech-cloudflare" },
+      { "label": "React Js", "class": "tech-react" },
+      { "label": "Next Js", "class": "tech-nextjs" },
+      { "label": "PostgreSQL", "class": "tech-postgresql" }
+    ],
+    "demo": "https://sansiro.blacktech.co.ke/"
+  },
+  {
+    "title": "Dry Associates Investment Bank",
+    "description": "Revamped and managing Dry Associates website using WordPress for a leading investment bank in Kenya.",
+    "image": "assets/img/dryassociates.png",
+    "alt": "Dry Associates Website",
+    "tech": [
+      { "label": "HTML5", "class": "tech-html" },
+      { "label": "CSS3", "class": "tech-css" },
+      { "label": "JavaScript", "class": "tech-js" },
+      { "label": "WordPress", "class": "tech-wordpress" }
+    ],
+    "demo": "https://www.dryassociates.com/"
+  },
+  {
+    "title": "Breakfast On Budget",
+    "description": "Full-stack e-commerce solution with real-time cart management, OpenStreetMap delivery validation, and seamless WhatsApp order processing built with React, Next.js, and TypeScript.",
+    "image": "assets/img/breakfast-on-budget.png",
+    "alt": "Breakfast On Budget",
+    "tech": [
+      { "label": "JavaScript", "class": "tech-js" },
+      { "label": "Next Js", "class": "tech-nextjs" },
+      { "label": "React Js", "class": "tech-react" },
+      { "label": "CSS3", "class": "tech-css" },
+      { "label": "Bootstrap", "class": "tech-bootstrap" },
+      { "label": "Vercel", "class": "tech-vercel" }
+    ],
+    "demo": "https://breakfast-on-budget.vercel.app/"
+  },
+  {
+    "title": "Flexx Motion Fitness",
+    "description": "Dynamic fitness website with modern UI/UX, workout programs, and member management features built with React.",
+    "image": "assets/img/flexx_motion.png",
+    "alt": "Flexx Motion Fitness",
+    "tech": [
+      { "label": "JavaScript", "class": "tech-js" },
+      { "label": "Next Js", "class": "tech-nextjs" },
+      { "label": "React Js", "class": "tech-react" },
+      { "label": "CSS3", "class": "tech-css" },
+      { "label": "TailWind", "class": "tech-css" },
+      { "label": "Vercel", "class": "tech-vercel" }
+    ],
+    "demo": "https://flexx-motion-fitness.vercel.app/"
+  },
+  {
+    "title": "Forex Factory Web Scraper",
+    "description": "Intelligent forex data scraper that monitors Forex Factory for high-impact news events and leverages WhatsApp Business API to deliver instant alerts for market movement notifications.",
+    "image": "assets/img/forex-scraper.svg",
+    "alt": "Forex Factory Web Scraper",
+    "tech": [
+      { "label": "Python", "class": "tech-python" },
+      { "label": "BeautifulSoup", "class": "tech-beautifulsoup" },
+      { "label": "Selenium", "class": "tech-selenium" },
+      { "label": "API", "class": "tech-api" }
+    ],
+    "code": "https://github.com/nipsalvin/Forex_Factory_Web_Scraper"
+  },
+  {
+    "title": "Simon Game",
+    "description": "Interactive memory game recreation of the classic Simon electronic game with modern styling, sound effects, and progressive difficulty levels.",
+    "image": "assets/img/simon-game.png",
+    "alt": "Simon Game",
+    "tech": [
+      { "label": "HTML5", "class": "tech-html" },
+      { "label": "CSS3", "class": "tech-css" },
+      { "label": "JavaScript", "class": "tech-js" },
+      { "label": "Git/Github", "class": "tech-git" }
+    ],
+    "code": "https://github.com/nipsalvin/simon_game",
+    "demo": "https://nipsalvin.github.io/simon_game/"
+  },
+  {
+    "title": "Snake Game",
+    "description": "Classic Snake game implementation with modern styling, smooth gameplay, score tracking, and responsive controls using Python Turtle graphics.",
+    "image": "assets/img/snake-game.png",
+    "alt": "Snake Game",
+    "tech": [
+      { "label": "Python", "class": "tech-python" },
+      { "label": "Tkinter", "class": "tech-tkinter" },
+      { "label": "Turtle Graphics", "class": "tech-turtle" }
+    ],
+    "code": "https://github.com/nipsalvin/udemy-100DaysOfCode/tree/master/snake_game"
+  }
+]

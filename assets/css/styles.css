@@ -1387,6 +1387,13 @@ img {
 
 .work__card {
   position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
   background: var(--white);
   border-radius: var(--radius-2xl);
   overflow: hidden;
@@ -1395,6 +1402,25 @@ img {
   border: 1px solid var(--gray-200);
   display: flex;
   flex-direction: column;
+}
+
+.work__open {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.work__open:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: -3px;
 }
 
 .work__card::before {
@@ -1474,7 +1500,7 @@ img {
 }
 
 .work__content {
-  padding: var(--space-8);
+  padding: var(--space-5);
   flex-grow: 1;
   display: flex;
   flex-direction: column;
@@ -1488,12 +1514,18 @@ img {
   line-height: 1.3;
 }
 
-.work__text {
-  font-size: var(--fs-base);
-  color: var(--text-secondary);
-  line-height: 1.7;
-  margin-bottom: var(--space-6);
-  flex-grow: 1;
+.work__card .work__text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  min-height: calc(1.7em * 2);
+  margin-bottom: 0;
+  flex-grow: 0;
+}
+
+.work__card > .work__actions {
+  padding: 0 var(--space-5) var(--space-5);
 }
 
 .work__tech {
@@ -1580,6 +1612,90 @@ img {
   background: var(--gray-600);
 }
 
+/*===== PROJECT DETAIL MODAL =====*/
+.project-modal {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+}
+
+.project-modal[hidden] {
+  display: none;
+}
+
+.project-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.72);
+}
+
+.project-modal__dialog {
+  position: relative;
+  z-index: 1;
+  width: min(680px, 100%);
+  max-height: min(90vh, 860px);
+  overflow: auto;
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-2xl);
+}
+
+.project-modal__close {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--white);
+  color: var(--text-primary);
+  font-size: var(--fs-2xl);
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+}
+
+.project-modal__close:hover {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
+.project-modal__close:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.project-modal__img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+}
+
+.project-modal__body {
+  padding: var(--space-8);
+}
+
+.project-modal__body .work__text {
+  margin-bottom: var(--space-6);
+}
+
+[data-theme="dark"] .project-modal__dialog,
+[data-theme="dark"] .project-modal__close {
+  background: var(--card-bg);
+  border-color: var(--card-border);
+  color: var(--text-primary);
+}
+
 /*===== TECHNOLOGY STACK BADGES - MUTED PROFESSIONAL COLORS =====*/
 .tech-tag {
   display: inline-flex;
@@ -1613,6 +1729,7 @@ img {
 
 /* Backend Technologies */
 .tech-tag.tech-nodejs,
+.tech-tag.tech-django,
 .tech-tag.tech-python,
 .tech-tag.tech-php,
 .tech-tag.tech-odoo,
@@ -1643,6 +1760,8 @@ img {
 
 /* Deployment & Tools */
 .tech-tag.tech-vercel,
+.tech-tag.tech-render,
+.tech-tag.tech-cloudflare,
 .tech-tag.tech-git,
 .tech-tag.tech-responsive,
 .tech-tag.tech-api,
@@ -1677,6 +1796,7 @@ img {
 }
 
 [data-theme="dark"] .tech-tag.tech-nodejs,
+[data-theme="dark"] .tech-tag.tech-django,
 [data-theme="dark"] .tech-tag.tech-python,
 [data-theme="dark"] .tech-tag.tech-php,
 [data-theme="dark"] .tech-tag.tech-odoo,
@@ -1704,6 +1824,8 @@ img {
 }
 
 [data-theme="dark"] .tech-tag.tech-vercel,
+[data-theme="dark"] .tech-tag.tech-render,
+[data-theme="dark"] .tech-tag.tech-cloudflare,
 [data-theme="dark"] .tech-tag.tech-git,
 [data-theme="dark"] .tech-tag.tech-responsive,
 [data-theme="dark"] .tech-tag.tech-api,
@@ -1914,6 +2036,30 @@ img {
 
 .contact__button:active {
   transform: translateY(0);
+}
+
+.contact__actions {
+  display: grid;
+  width: max-content;
+  max-width: 100%;
+  margin-inline: auto;
+  gap: var(--space-6);
+}
+
+.contact__actions .contact__button,
+.contact__actions .button--outline {
+  width: 100%;
+}
+
+.contact__notice {
+  margin-top: var(--space-4);
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.contact__notice[hidden] {
+  display: none;
 }
 
 .contact__social {
