@@ -127,6 +127,7 @@ document.getElementById('year').textContent = currentYear;
 /*=== EXPERIENCE YEARS ===*/
 const experienceYears = currentYear - startYear;
 document.getElementById('experience-years').textContent = experienceYears;
+/* === End of Years Display ===*/
 
 /*===== PORTFOLIO PROJECTS =====*/
 function createProjectAction(href, className, iconClass, label) {
